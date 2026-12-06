@@ -109,7 +109,9 @@ Especificación final de integración con SAP Business One · Mapa de tablas SAP
 (tablas y campos de SAP que usa la plataforma y por qué vía) · Informe de seguridad, roles y control
 de accesos · Manual técnico · Colección Postman-Bruno (carpeta `Coleccion Postman-Bruno/`, con su
 `LEEME.md`) · Despliegue Docker (carpeta `Despliegue Docker/`: `Dockerfile`, `docker-compose.yml`,
-plantillas `.env` y README de instalación).
+plantillas `.env` y README de instalación) · Base de datos (carpeta
+[`Base de datos/`](Fase_2/Evidencias%20Proyecto/Base%20de%20datos/): modelo de datos con diagramas
+entidad-relación y diccionario de datos, y respaldo SQL de demostración con datos ficticios).
 
 ## Cómo levantar la plataforma
 
